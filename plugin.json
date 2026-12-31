@@ -1,0 +1,1 @@
+{"apiVersion":1,"author":"Mewi Studio","description":"发说说、看说说动态（登录态自己配置）","entry":"main.py","id":"qzone","name":"QQ空间","permissions":["message.receive","message.reply","log","config","network"],"version":"1.0.0"}
